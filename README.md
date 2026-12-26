@@ -26,4 +26,4 @@ https://github.com/user-attachments/assets/1d7e221e-a1a0-449e-af34-cb8d33c90a0c
 * I want to add a tachometer-fan, so the motor starting current can be provided
 * The I2C display library I used is seemingly not too reliable, with the display sometimes just not working. My hardware could definitely be at fault aswell.
 * The schematic is as follows:
-![Electrical schematic of the system](schematic\Schematic_FumeExtractor_2026-12-26.png)
+  ![Electrical schematic of the system](./schematic/Schematic_FumeExtractor_2026-12-26.png)
